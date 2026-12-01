@@ -3,11 +3,11 @@
 
 ### Full-Stack JavaScript Developer | React.js | Node.js | Express.js | MongoDB
 
-I'm a JavaScript developer focused on building responsive web applications and RESTful APIs using the MERN stack.
+I build responsive web applications and RESTful APIs using JavaScript and the MERN stack.
 
-I enjoy understanding how software works beyond the user interface — from frontend interactions and HTTP communication to backend architecture, authentication, database operations, and application security.
+My focus is on understanding how applications work beyond the user interface — including frontend architecture, HTTP communication, backend development, authentication, database operations, and API integration.
 
-Currently, I'm strengthening my full-stack engineering skills through practical projects, problem-solving, debugging, and a deeper understanding of software development fundamentals.
+I believe in learning through practical implementation, understanding the fundamentals, and building software with purpose.
 
 ---
 
@@ -21,8 +21,7 @@ Currently, I'm strengthening my full-stack engineering skills through practical 
 - Axios
 
 **Backend Development**
-- Node.js
-- Express.js
+- Node.js, Express.js
 - RESTful API Development
 - JWT Authentication & Authorization
 - Middleware & Protected Routes
@@ -32,7 +31,6 @@ Currently, I'm strengthening my full-stack engineering skills through practical 
 **Database & Data Management**
 - MongoDB
 - Mongoose
-- JSON
 - LocalStorage
 
 **Development Tools**
@@ -44,26 +42,42 @@ Currently, I'm strengthening my full-stack engineering skills through practical 
 
 ---
 
+## 💼 Professional Experience
+
+**Full Stack Development Intern — AppRo8**
+
+*3-month internship | Completed November 2026*
+
+- Successfully completed the Full Stack Development internship program.
+- Applied frontend and backend development concepts through practical project work.
+- Developed a full-stack Task Manager application as part of the internship.
+
+**Credential:** CERT-rabr-0019  
+[Verify Certificate](https://appro8.com/verify)
+
+---
+
 ## 🚀 Featured Projects
 
 ### 1. Task Manager — Full-Stack Application
 
-A full-stack task management application built with React and Node.js, featuring user authentication and personalized task management.
+A full-stack task management application built with React and Node.js, allowing authenticated users to manage their personal tasks through a responsive dashboard.
 
 **Tech Stack:** React · JavaScript · Node.js · Express.js · MongoDB · Mongoose · JWT · Axios
 
-**Key Features:**
+**Key Features**
 - User registration and login
 - JWT-based authentication
 - Protected routes and authorization
 - Automatic token handling using Axios interceptors
 - Task creation, updating, and deletion
 - User-specific task management
-- API integration between frontend and backend
+- Search and status filtering
 - Loading and error states
 - Responsive dashboard interface
 
-🔗 [View Repository](https://github.com/FatimaGhafoor/task-manager-fullstack)
+🔗 [View Repository](https://github.com/FatimaGhafoor/task-manager-fullstack)  
+🌐 [Live Application](https://task-manager-fullstack-psi-ecru.vercel.app)
 
 ### 2. Task Management API
 
@@ -71,18 +85,19 @@ A RESTful backend application designed to manage user-specific tasks with authen
 
 **Tech Stack:** Node.js · Express.js · MongoDB · Mongoose · JWT · Zod · Swagger
 
-**Key Features:**
+**Key Features**
 - User registration and login
 - Password hashing using bcryptjs
 - JWT-based authentication
 - Protected API endpoints
-- CRUD operations for tasks
+- Task CRUD operations
 - Request validation using Zod
 - User-specific resource authorization
 - Centralized error handling
 - API documentation with Swagger
 
-🔗 [View Repository](https://github.com/FatimaGhafoor/task-api)
+🔗 [View Repository](https://github.com/FatimaGhafoor/task-api)  
+📘 [API Documentation](https://task-api-ecru.vercel.app/api-docs)
 
 ### 3. GitHub User Explorer
 
@@ -90,14 +105,13 @@ A React application that allows users to search and explore GitHub profiles usin
 
 **Tech Stack:** React · JavaScript · GitHub API · Axios · React Router
 
-**Key Features:**
+**Key Features**
 - GitHub API integration
 - Dynamic user profile search
 - Reusable React components
 - Client-side routing
 - Loading and error states
 - Search filtering and pagination
-- API response handling
 
 🔗 [View Repository](https://github.com/FatimaGhafoor/github-user-explorer)
 
@@ -107,7 +121,7 @@ A responsive task management application developed to strengthen React fundament
 
 **Tech Stack:** React · JavaScript · LocalStorage
 
-**Key Features:**
+**Key Features**
 - Add, update, and delete tasks
 - Search and filtering
 - Task completion management
@@ -118,55 +132,23 @@ A responsive task management application developed to strengthen React fundament
 
 🔗 [View Repository](https://github.com/FatimaGhafoor/my-todo-app)
 
-### 5. Vanilla JavaScript Task Manager
-
-A task management application built with Vanilla JavaScript, focusing on CRUD operations, application logic, and REST API integration.
-
-**Tech Stack:** JavaScript · REST API · HTML5 · CSS3
-
-**Key Features:**
-- CRUD operations
-- Search and filtering
-- Sorting and pagination
-- Drag-and-drop task management
-- API error handling
-- Loading states
-- LocalStorage fallback
-
-🔗 [Explore My Repositories](https://github.com/FatimaGhafoor?tab=repositories)
-
 ---
 
-## 📚 Currently Learning & Exploring
+## 📚 Engineering Interests
 
-I'm continuously working on strengthening my software engineering foundations:
+I enjoy exploring the foundations behind modern software development:
 
-- Advanced JavaScript and asynchronous programming
-- React architecture and application design
-- Node.js and Express.js internals
-- HTTP, networking, and API communication
-- Database design and query optimization
+- JavaScript and asynchronous programming
+- React architecture and component design
+- Node.js and backend engineering
+- HTTP protocols and API communication
+- Database design and data management
 - Authentication and application security
 - Data Structures and Algorithms
-- Problem-solving and System Design fundamentals
-- AI integration in web applications
+- Problem-solving and System Design
+- Artificial Intelligence and its integration with software applications
 
-My learning philosophy is to understand the concepts behind the code, build practical solutions, debug independently, and continuously improve through feedback.
-
----
-
-## 🎯 Career Interests
-
-I'm interested in opportunities as a:
-
-- Junior Full-Stack JavaScript Developer
-- Junior React / Frontend Developer
-- Junior Software Developer
-- Full-Stack Developer Intern
-
-I'm looking forward to collaborating with development teams, learning from experienced engineers, and contributing to real-world software products.
-
-My long-term goal is to grow into a strong Full-Stack Software Engineer and explore the intersection of Web Development and Artificial Intelligence.
+My learning philosophy is simple: understand the concepts, implement them, debug independently, and improve continuously.
 
 ---
 
